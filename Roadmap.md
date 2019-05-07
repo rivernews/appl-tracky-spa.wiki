@@ -10,4 +10,4 @@
 
 ## Backend
 
-- [ ] Decide to optimize cost and stick to AWS, or switch to a different cloud service provider.
+- [ ] Decide to optimize cost and stick to AWS, or switch to a different cloud service provider. [#5](https://github.com/rivernews/appl-tracky-api/issues/5)
