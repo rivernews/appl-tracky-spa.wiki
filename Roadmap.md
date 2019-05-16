@@ -7,7 +7,7 @@
 
 - [ ] Work on delete link, [#19](https://github.com/rivernews/appl-tracky-spa/issues/19)
 - [ ] Work on initial value refactoring, [#34](https://github.com/rivernews/appl-tracky-spa/issues/34)
-- [ ] Validation: consider using Yup.
+- [ ] Validation: consider using Yup. [#22](https://github.com/rivernews/appl-tracky-spa/issues/22)
 
 ## Backend
 
