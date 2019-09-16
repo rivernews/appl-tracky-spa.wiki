@@ -10,7 +10,7 @@
 
 `application-component.ts`, add a block for displaying the new field.
 
-### Form component
+### Do we need a new field component?
 
 If the new field can reuse existing field components like `link`, `input` (simple one-line text/time/...), etc, then can skip this step. Otherwise we create a field component. In the case for `application.notes`, it's a rich text field that uses component `CKeditor` to generate rich content.
 
@@ -24,7 +24,7 @@ The most important part here is the `FormField` component. Here we create a `For
 
 And that's most of the cases what you need!
 
-### Use the new field component
+### Use the new field component in form component!
 
 In our example, the field `notes` belongs to `application`, so we want to add our `notes` form field component to the application form component. In application form field, you'll new the meta class and add it to `this.formFieldPropsList`. You can look at the existing newed metas in the list to help you finish.
 
