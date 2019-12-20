@@ -45,3 +45,9 @@ const myComponent: FunctionComponent<IMyComponentProps> = (props) => {
   return <input onChange={myUICallbackFunction}>
 }
 ```
+
+## References
+
+- [Writing React Hook Components in Typescript](https://fettblog.eu/typescript-react/hooks/#usestate)
+- [React doc: Using State Hook](https://reactjs.org/docs/hooks-state.html)
+- [SO: how to use state hook function in nested function?](https://stackoverflow.com/a/53906907/9814131)
