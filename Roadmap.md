@@ -1,7 +1,10 @@
+## Data oriented enhancement
+- [ ] Auto-complete upon search input
+
 ## Application Page
 
-- [ ] A company name search function to filter company
-- [ ] Tabbed page
+- [x] A company name search function to filter company
+- [x] Tabbed page
 
 ## Form
 
@@ -12,8 +15,8 @@
 
 ## Authentication & Data Persistent
 
-- [ ] Avoid frequent login. [#30](https://github.com/rivernews/appl-tracky-spa/issues/30)
+- [x] Avoid frequent login. [#30](https://github.com/rivernews/appl-tracky-spa/issues/30)
 
 ## Backend
 
-- [ ] Decide to optimize cost and stick to AWS, or switch to a different cloud service provider. [#5](https://github.com/rivernews/appl-tracky-api/issues/5)
+- [x] Decide to optimize cost and stick to AWS, or switch to a different cloud service provider. [#5](https://github.com/rivernews/appl-tracky-api/issues/5)
