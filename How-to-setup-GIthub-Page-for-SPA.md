@@ -1,0 +1,1 @@
+Basically referring to [this issue instruction](https://github.com/rivernews/appl-tracky-spa/issues/40).
