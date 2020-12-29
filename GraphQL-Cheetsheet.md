@@ -22,4 +22,4 @@
 - Apollo client is a popular option for making graphql request
 - CORS: as long as server side is setup to whitelist frontend's origin, most likely already did for REST API, then you're good. Just make sure to send over the 
 - Dealing with CSRF
-    - 
+    - See the same topic in "Server Side". Chances are we don't need to deal with this.
