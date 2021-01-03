@@ -16,6 +16,9 @@
     - As long as you're not using session auth, instead like JWT, and you protect graphql endpoint by checking on `request.user`, it is fine to exempt.
 - Dealing with auth - protecting graphql endpoint, only allow login user to request any data
     - See [graphene-django doc](https://docs.graphene-python.org/projects/django/en/latest/authorization/#adding-login-required)
+- Deal with auth - apply JWT authentication
+    - If you use restframework-jwt, then it's only for REST API endpoints. You have to setup Graphql's endpoints (view) separately.
+    - Check out [this GitHub comment](https://github.com/graphql-python/graphene-django/issues/476#issuecomment-409796386)
 - TODO: How to standardize all error to json response, instead of HTML
     - Looks like the issue here is Django's `LoginRequiredMixin` returning HTML. Is there better way?
 
