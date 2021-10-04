@@ -2,7 +2,7 @@
 
 [Typography component](https://v4.mui.com/api/typography/). [System Typography](https://v4.mui.com/system/typography/)
 
-[List](https://v4.mui.com/api/list/).
+[List](https://v4.mui.com/components/lists/).
 
 [Migrating from v4 to v5](https://mui.com/guides/migration-v4/).
 
