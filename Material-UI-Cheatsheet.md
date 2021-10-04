@@ -7,3 +7,7 @@
 [Migrating from v4 to v5](https://mui.com/guides/migration-v4/).
 
 [v4 documentation](https://v4.mui.com)
+
+## Legacy Material
+
+We previously uses [Google React material library](https://github.com/material-components/material-components-web-react).
