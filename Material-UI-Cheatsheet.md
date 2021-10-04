@@ -1,6 +1,6 @@
 [Flexbox](https://v4.mui.com/system/flexbox/) - responsive layout.
 
-[Typography](https://v4.mui.com/system/typography/)
+[Typography component](https://v4.mui.com/api/typography/). [System Typography](https://v4.mui.com/system/typography/)
 
 [Migrating from v4 to v5](https://mui.com/guides/migration-v4/).
 
